@@ -1,6 +1,6 @@
 cask "xiaomi-debloater" do
-  version "1.1.2"
-  sha256 "49e99fc3ea692cf1f39753db9a163c7d1859368d619c9fe21ec51c595a7817eb"
+  version "1.1.3"
+  sha256 "653e3e9251ccc8775c4d1bcfd0c79017013d6fa1c2c46923bb9dc54c3c870f42"
 
   url "https://github.com/fadeltd/xiaomi-debloater/releases/download/v#{version}/xiaomi-debloater-v#{version}-macos-universal.zip"
   name "Xiaomi Debloater"
